@@ -17,12 +17,16 @@ not just using one someone else built.
 - AWS EC2 (Ubuntu)
 - Prometheus
 - Node Exporter  
-- Grafana
+ Grafana
 
 ## What I monitored
 - CPU usage per core
 - Memory usage
 - System load
+
+##Dashboard Screenshot
+<img width="2876" height="1366" alt="image" src="https://github.com/user-attachments/assets/f9dce521-154e-4dec-a992-e472965e9a59" />
+
 
 ## How to run this yourself
 1. Spin up an Ubuntu EC2 instance on AWS
