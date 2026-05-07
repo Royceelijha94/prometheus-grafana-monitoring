@@ -24,7 +24,7 @@ not just using one someone else built.
 - Memory usage
 - System load
 
-##Dashboard Screenshot
+## Dashboard Screenshot
 <img width="2876" height="1366" alt="image" src="https://github.com/user-attachments/assets/f9dce521-154e-4dec-a992-e472965e9a59" />
 
 
